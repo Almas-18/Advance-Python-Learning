@@ -1,0 +1,344 @@
+[
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-10-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-10-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 100,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 50,
+        "category": "Transport",
+        "note": "Bus fare",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 200,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 150,
+        "category": "Entertainment",
+        "note": "Movie",
+        "date": "2026-12-01"
+    },
+    {
+        "amount": 300,
+        "category": "Shopping",
+        "note": "Clothes",
+        "date": "2026-12-01"
+    }
+]
